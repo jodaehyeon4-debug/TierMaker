@@ -1,0 +1,296 @@
+{
+ "v": 1,
+ "title": "우리 반 교과 티어 — 가장 재미있었던 수업은?",
+ "tiers": [
+  {
+   "label": "S",
+   "color": "#ff7f7f",
+   "max": 3,
+   "items": []
+  },
+  {
+   "label": "A",
+   "color": "#ffbf7f",
+   "max": 6,
+   "items": []
+  },
+  {
+   "label": "B",
+   "color": "#ffdf7f",
+   "max": 8,
+   "items": []
+  },
+  {
+   "label": "C",
+   "color": "#ffff7f",
+   "max": 8,
+   "items": []
+  },
+  {
+   "label": "D",
+   "color": "#bfff7f",
+   "max": 7,
+   "items": []
+  }
+ ],
+ "pool": [
+  "c01",
+  "c02",
+  "c03",
+  "c04",
+  "c05",
+  "c06",
+  "c07",
+  "c08",
+  "c09",
+  "c10",
+  "c11",
+  "c12",
+  "c13",
+  "c14",
+  "c15",
+  "c16",
+  "c17",
+  "c18",
+  "c19",
+  "c20",
+  "c21",
+  "c22",
+  "c23",
+  "c24",
+  "c25",
+  "c26",
+  "c27",
+  "c28",
+  "c29",
+  "c30",
+  "c31",
+  "c32"
+ ],
+ "items": {
+  "c01": {
+   "type": "img",
+   "src": "templates/CLASS/01.webp",
+   "cap": "",
+   "title": "UOI 1 헌법 만들기",
+   "desc": "HWOO · 우리 반 헌법 만들기"
+  },
+  "c02": {
+   "type": "img",
+   "src": "templates/CLASS/02.webp",
+   "cap": "",
+   "title": "UOI 2 상생 도시",
+   "desc": "WWPT · 인구이동, 상생 도시 계획·제작"
+  },
+  "c03": {
+   "type": "img",
+   "src": "templates/CLASS/03.webp",
+   "cap": "",
+   "title": "UOI 3 생활자원",
+   "desc": "WWA · 생활자원 관리, 수학여행 기획"
+  },
+  "c04": {
+   "type": "img",
+   "src": "templates/CLASS/04.webp",
+   "cap": "",
+   "title": "UOI 4 국제교류",
+   "desc": "STP · 국제교류"
+  },
+  "c05": {
+   "type": "img",
+   "src": "templates/CLASS/05.webp",
+   "cap": "",
+   "title": "UOI 5 국가유산",
+   "desc": "HWEO · 국가유산"
+  },
+  "c06": {
+   "type": "img",
+   "src": "templates/CLASS/06.webp",
+   "cap": "",
+   "title": "UOI 6 날씨와 기후",
+   "desc": "HTWW · 날씨와 기후"
+  },
+  "c07": {
+   "type": "img",
+   "src": "templates/CLASS/07.webp",
+   "cap": "",
+   "title": "혼합 계산",
+   "desc": "수학 5-1 · 자연수의 혼합 계산"
+  },
+  "c08": {
+   "type": "img",
+   "src": "templates/CLASS/08.webp",
+   "cap": "",
+   "title": "약수와 배수",
+   "desc": "수학 5-1 · 약수와 배수"
+  },
+  "c09": {
+   "type": "img",
+   "src": "templates/CLASS/09.webp",
+   "cap": "",
+   "title": "규칙과 대응",
+   "desc": "수학 5-1 · 규칙과 대응"
+  },
+  "c10": {
+   "type": "img",
+   "src": "templates/CLASS/10.webp",
+   "cap": "",
+   "title": "약분과 통분",
+   "desc": "수학 5-1 · 약분과 통분"
+  },
+  "c11": {
+   "type": "img",
+   "src": "templates/CLASS/11.webp",
+   "cap": "",
+   "title": "분수 덧셈·뺄셈",
+   "desc": "수학 5-1 · 분수의 덧셈과 뺄셈"
+  },
+  "c12": {
+   "type": "img",
+   "src": "templates/CLASS/12.webp",
+   "cap": "",
+   "title": "다각형 둘레·넓이",
+   "desc": "수학 5-1 · 다각형의 둘레와 넓이"
+  },
+  "c13": {
+   "type": "img",
+   "src": "templates/CLASS/13.webp",
+   "cap": "",
+   "title": "수의 범위·어림",
+   "desc": "수학 5-2 · 수의 범위와 어림하기"
+  },
+  "c14": {
+   "type": "img",
+   "src": "templates/CLASS/14.webp",
+   "cap": "",
+   "title": "분수의 곱셈",
+   "desc": "수학 5-2 · 분수의 곱셈"
+  },
+  "c15": {
+   "type": "img",
+   "src": "templates/CLASS/15.webp",
+   "cap": "",
+   "title": "합동과 대칭",
+   "desc": "수학 5-2 · 합동과 대칭"
+  },
+  "c16": {
+   "type": "img",
+   "src": "templates/CLASS/16.webp",
+   "cap": "",
+   "title": "소수의 곱셈",
+   "desc": "수학 5-2 · 소수의 곱셈"
+  },
+  "c17": {
+   "type": "img",
+   "src": "templates/CLASS/17.webp",
+   "cap": "",
+   "title": "직육면체",
+   "desc": "수학 5-2 · 직육면체"
+  },
+  "c18": {
+   "type": "img",
+   "src": "templates/CLASS/18.webp",
+   "cap": "",
+   "title": "평균과 가능성",
+   "desc": "수학 5-2 · 평균과 가능성"
+  },
+  "c19": {
+   "type": "img",
+   "src": "templates/CLASS/19.webp",
+   "cap": "",
+   "title": "국어 1학기",
+   "desc": "국어 5-1"
+  },
+  "c20": {
+   "type": "img",
+   "src": "templates/CLASS/20.webp",
+   "cap": "",
+   "title": "국어 2학기",
+   "desc": "국어 5-2"
+  },
+  "c21": {
+   "type": "img",
+   "src": "templates/CLASS/21.webp",
+   "cap": "",
+   "title": "과학 1학기",
+   "desc": "과학 5-1"
+  },
+  "c22": {
+   "type": "img",
+   "src": "templates/CLASS/22.webp",
+   "cap": "",
+   "title": "과학 2학기",
+   "desc": "과학 5-2"
+  },
+  "c23": {
+   "type": "img",
+   "src": "templates/CLASS/23.webp",
+   "cap": "",
+   "title": "영어 1학기",
+   "desc": "영어 5-1"
+  },
+  "c24": {
+   "type": "img",
+   "src": "templates/CLASS/24.webp",
+   "cap": "",
+   "title": "영어 2학기",
+   "desc": "영어 5-2"
+  },
+  "c25": {
+   "type": "img",
+   "src": "templates/CLASS/25.webp",
+   "cap": "",
+   "title": "체육",
+   "desc": "체육"
+  },
+  "c26": {
+   "type": "img",
+   "src": "templates/CLASS/26.webp",
+   "cap": "",
+   "title": "미술",
+   "desc": "미술"
+  },
+  "c27": {
+   "type": "img",
+   "src": "templates/CLASS/27.webp",
+   "cap": "",
+   "title": "음악(국악)",
+   "desc": "음악 · 국악"
+  },
+  "c28": {
+   "type": "img",
+   "src": "templates/CLASS/28.webp",
+   "cap": "",
+   "title": "실과",
+   "desc": "실과 · 라면 콘테스트, 동식물 키우기, 코딩, 생활자원"
+  },
+  "c29": {
+   "type": "img",
+   "src": "templates/CLASS/29.webp",
+   "cap": "",
+   "title": "도덕(책읽기)",
+   "desc": "도덕 · 책 읽기"
+  },
+  "c30": {
+   "type": "img",
+   "src": "templates/CLASS/30.webp",
+   "cap": "",
+   "title": "창체 동아리",
+   "desc": "창의적 체험활동 · 동아리"
+  },
+  "c31": {
+   "type": "img",
+   "src": "templates/CLASS/31.webp",
+   "cap": "",
+   "title": "인성교육",
+   "desc": "창의적 체험활동 · 선생님의 즐거운 인성교육"
+  },
+  "c32": {
+   "type": "img",
+   "src": "templates/CLASS/32.webp",
+   "cap": "",
+   "title": "사회(역사)",
+   "desc": "사회 · 역사"
+  }
+ }
+}
