@@ -31,6 +31,7 @@ function startPage() {
     <p class="err" id="startErr"></p>
     <div class="sets"><span>만들어 둔 수업 세트:</span>
       <button class="chip" data-set="BANCHAN">BANCHAN · 급식 반찬</button>
+      <button class="chip" data-set="MEMORY">MEMORY · 1년 교육활동</button>
       <button class="chip" data-set="SEJONG">SEJONG · 세종대왕의 업적</button></div>
     ${recent.length ? `<h2>최근에 연 모둠 활동</h2><div class="recent">${recent.slice(0, 8).map(r => `<a class="btn" href="?code=${esc(r.code)}"><b>${esc(r.code)}</b> ${esc(r.title)} · ${r.groups}모둠</a>`).join("")}</div>` : ""}
     <p class="hint">직접 만든 티어표로 열려면: 티어메이커 앱 → ⋯ → 교사용 → 모둠 활동 열기</p>

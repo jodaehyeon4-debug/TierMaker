@@ -1,0 +1,264 @@
+{
+ "v": 1,
+ "title": "우리 반 1년 교육활동 티어리스트",
+ "tiers": [
+  {
+   "label": "S",
+   "color": "#ff7f7f",
+   "max": 3,
+   "items": []
+  },
+  {
+   "label": "A",
+   "color": "#ffbf7f",
+   "max": 5,
+   "items": []
+  },
+  {
+   "label": "B",
+   "color": "#ffdf7f",
+   "max": 7,
+   "items": []
+  },
+  {
+   "label": "C",
+   "color": "#ffff7f",
+   "max": 7,
+   "items": []
+  },
+  {
+   "label": "D",
+   "color": "#bfff7f",
+   "max": 6,
+   "items": []
+  }
+ ],
+ "pool": [
+  "m01",
+  "m02",
+  "m03",
+  "m04",
+  "m05",
+  "m06",
+  "m07",
+  "m08",
+  "m09",
+  "m10",
+  "m11",
+  "m12",
+  "m13",
+  "m14",
+  "m15",
+  "m16",
+  "m17",
+  "m18",
+  "m19",
+  "m20",
+  "m21",
+  "m22",
+  "m23",
+  "m24",
+  "m25",
+  "m26",
+  "m27",
+  "m28"
+ ],
+ "items": {
+  "m01": {
+   "type": "img",
+   "src": "templates/MEMORY/01.webp",
+   "cap": "",
+   "title": "3/3 첫만남",
+   "desc": "3/3 · 첫만남 (봄)"
+  },
+  "m02": {
+   "type": "img",
+   "src": "templates/MEMORY/02.webp",
+   "cap": "",
+   "title": "3/27 감자 심기",
+   "desc": "3/27 · 감자 심기 (봄)"
+  },
+  "m03": {
+   "type": "img",
+   "src": "templates/MEMORY/03.webp",
+   "cap": "",
+   "title": "4/7 삼짇날 화전 만들기",
+   "desc": "4/7 · 삼짇날 화전 만들기 (봄)"
+  },
+  "m04": {
+   "type": "img",
+   "src": "templates/MEMORY/04.webp",
+   "cap": "",
+   "title": "4/7 봄날 피크닉",
+   "desc": "4/7 · 봄날 피크닉 (봄)"
+  },
+  "m05": {
+   "type": "img",
+   "src": "templates/MEMORY/05.webp",
+   "cap": "",
+   "title": "4/15 5학년 교실 공사",
+   "desc": "4/15 · 5학년 교실 공사 (봄)"
+  },
+  "m06": {
+   "type": "img",
+   "src": "templates/MEMORY/06.webp",
+   "cap": "",
+   "title": "4/27 우리 반 헌법 완성",
+   "desc": "4/27 · 우리 반 헌법 완성 (봄)"
+  },
+  "m07": {
+   "type": "img",
+   "src": "templates/MEMORY/07.webp",
+   "cap": "",
+   "title": "5/4 춘향제 사제동행",
+   "desc": "5/4 · 춘향제 사제동행 (봄)"
+  },
+  "m08": {
+   "type": "img",
+   "src": "templates/MEMORY/08.webp",
+   "cap": "",
+   "title": "5/7 IB 월드스쿨 인증심사",
+   "desc": "5/7 · IB 월드스쿨 인증심사 (봄)"
+  },
+  "m09": {
+   "type": "img",
+   "src": "templates/MEMORY/09.webp",
+   "cap": "",
+   "title": "5/12 119 안전센터체험",
+   "desc": "5/12 · 119 안전센터체험 (봄)"
+  },
+  "m10": {
+   "type": "img",
+   "src": "templates/MEMORY/10.webp",
+   "cap": "",
+   "title": "6/9 여학생 사제동행",
+   "desc": "6/9 · 여학생 사제동행 (여름)"
+  },
+  "m11": {
+   "type": "img",
+   "src": "templates/MEMORY/11.webp",
+   "cap": "",
+   "title": "6/12 버스킹행사",
+   "desc": "6/12 · 버스킹행사 (여름)"
+  },
+  "m12": {
+   "type": "img",
+   "src": "templates/MEMORY/12.webp",
+   "cap": "",
+   "title": "6/16 인구이동 ACTION 마인크래프트",
+   "desc": "6/16 · 인구이동 ACTION 마인크래프트 (여름)"
+  },
+  "m13": {
+   "type": "img",
+   "src": "templates/MEMORY/13.webp",
+   "cap": "",
+   "title": "6/17 마인크래프트 도시 소개",
+   "desc": "6/17 · 마인크래프트 도시 소개 (여름)"
+  },
+  "m14": {
+   "type": "img",
+   "src": "templates/MEMORY/14.webp",
+   "cap": "",
+   "title": "6/19 단오행사",
+   "desc": "6/19 · 단오행사 (여름)"
+  },
+  "m15": {
+   "type": "img",
+   "src": "templates/MEMORY/15.webp",
+   "cap": "",
+   "title": "6/25 대한민국 VS 체코 경기관람",
+   "desc": "6/25 · 대한민국 VS 체코 경기관람 (여름)"
+  },
+  "m16": {
+   "type": "img",
+   "src": "templates/MEMORY/16.webp",
+   "cap": "",
+   "title": "7/3 워리스톤 만들기",
+   "desc": "7/3 · 워리스톤 만들기 (여름)"
+  },
+  "m17": {
+   "type": "img",
+   "src": "templates/MEMORY/17.webp",
+   "cap": "",
+   "title": "7/3 사제동행 2 (남자 1조)",
+   "desc": "7/3 · 사제동행 2 (남자 1조) (여름)"
+  },
+  "m18": {
+   "type": "img",
+   "src": "templates/MEMORY/18.webp",
+   "cap": "",
+   "title": "7/10 남원시의회 체험학습",
+   "desc": "7/10 · 남원시의회 체험학습 (여름)"
+  },
+  "m19": {
+   "type": "img",
+   "src": "templates/MEMORY/19.webp",
+   "cap": "",
+   "title": "7/22 빙수 만들기",
+   "desc": "7/22 · 빙수 만들기 (여름)"
+  },
+  "m20": {
+   "type": "img",
+   "src": "templates/MEMORY/20.webp",
+   "cap": "",
+   "title": "7/23 수학여행 기획 발표",
+   "desc": "7/23 · 수학여행 기획 발표 (여름)"
+  },
+  "m21": {
+   "type": "img",
+   "src": "templates/MEMORY/21.webp",
+   "cap": "",
+   "title": "9/7 국제교류 사물놀이 촬영",
+   "desc": "9/7 · 국제교류 사물놀이 촬영 (가을)"
+  },
+  "m22": {
+   "type": "img",
+   "src": "templates/MEMORY/22.webp",
+   "cap": "",
+   "title": "9/11 남아서 치킨+남한산성",
+   "desc": "9/11 · 남아서 치킨+남한산성 (가을)"
+  },
+  "m23": {
+   "type": "img",
+   "src": "templates/MEMORY/23.webp",
+   "cap": "",
+   "title": "9/29 국제교류 현장체험학습",
+   "desc": "9/29 · 국제교류 현장체험학습 (가을)"
+  },
+  "m24": {
+   "type": "img",
+   "src": "templates/MEMORY/24.webp",
+   "cap": "",
+   "title": "10/28 왕BTI 공개수업",
+   "desc": "10/28 · 왕BTI 공개수업 (가을)"
+  },
+  "m25": {
+   "type": "img",
+   "src": "templates/MEMORY/25.webp",
+   "cap": "",
+   "title": "11/5 수학여행",
+   "desc": "11/5 · 수학여행 (가을)"
+  },
+  "m26": {
+   "type": "img",
+   "src": "templates/MEMORY/26.webp",
+   "cap": "",
+   "title": "11/20 김장 행사",
+   "desc": "11/20 · 김장 행사 (가을)"
+  },
+  "m27": {
+   "type": "img",
+   "src": "templates/MEMORY/27.webp",
+   "cap": "",
+   "title": "11/24 숭례문 모의재판",
+   "desc": "11/24 · 숭례문 모의재판 (가을)"
+  },
+  "m28": {
+   "type": "img",
+   "src": "templates/MEMORY/28.webp",
+   "cap": "",
+   "title": "11/27 2226 박물관 도슨트",
+   "desc": "11/27 · 2226 박물관 도슨트 (가을)"
+  }
+ }
+}
