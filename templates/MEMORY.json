@@ -11,19 +11,19 @@
   {
    "label": "A",
    "color": "#ffbf7f",
-   "max": 5,
+   "max": 6,
    "items": []
   },
   {
    "label": "B",
    "color": "#ffdf7f",
-   "max": 7,
+   "max": 8,
    "items": []
   },
   {
    "label": "C",
    "color": "#ffff7f",
-   "max": 7,
+   "max": 8,
    "items": []
   },
   {
@@ -61,7 +61,10 @@
   "m25",
   "m26",
   "m27",
-  "m28"
+  "m28",
+  "m29",
+  "m30",
+  "m31"
  ],
  "items": {
   "m01": {
@@ -229,36 +232,57 @@
    "type": "img",
    "src": "templates/MEMORY/24.webp",
    "cap": "",
-   "title": "10/28 왕BTI 공개수업",
-   "desc": "10/28 · 왕BTI 공개수업 (가을)"
+   "title": "10/16 사제동행 3 (남자 2팀)",
+   "desc": "10/16 · 사제동행 3 (남자 2팀) (가을)"
   },
   "m25": {
    "type": "img",
    "src": "templates/MEMORY/25.webp",
    "cap": "",
-   "title": "11/5 수학여행",
-   "desc": "11/5 · 수학여행 (가을)"
+   "title": "10/28 왕BTI 공개수업",
+   "desc": "10/28 · 왕BTI 공개수업 (가을)"
   },
   "m26": {
    "type": "img",
    "src": "templates/MEMORY/26.webp",
    "cap": "",
-   "title": "11/20 김장 행사",
-   "desc": "11/20 · 김장 행사 (가을)"
+   "title": "11/5 수학여행",
+   "desc": "11/5 · 수학여행 (가을)"
   },
   "m27": {
    "type": "img",
    "src": "templates/MEMORY/27.webp",
    "cap": "",
-   "title": "11/24 숭례문 모의재판",
-   "desc": "11/24 · 숭례문 모의재판 (가을)"
+   "title": "11/20 김장 행사",
+   "desc": "11/20 · 김장 행사 (가을)"
   },
   "m28": {
    "type": "img",
    "src": "templates/MEMORY/28.webp",
    "cap": "",
+   "title": "11/24 숭례문 모의재판",
+   "desc": "11/24 · 숭례문 모의재판 (가을)"
+  },
+  "m29": {
+   "type": "img",
+   "src": "templates/MEMORY/29.webp",
+   "cap": "",
    "title": "11/27 2226 박물관 도슨트",
    "desc": "11/27 · 2226 박물관 도슨트 (가을)"
+  },
+  "m30": {
+   "type": "img",
+   "src": "templates/MEMORY/30.webp",
+   "cap": "",
+   "title": "연중 국제교류 온라인수업 (6회)",
+   "desc": "연중 · 국제교류 온라인수업 (6회) (1년 내내)"
+  },
+  "m31": {
+   "type": "img",
+   "src": "templates/MEMORY/31.webp",
+   "cap": "",
+   "title": "수시 자전거여행",
+   "desc": "수시 · 자전거여행 (1년 내내)"
   }
  }
 }
