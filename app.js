@@ -794,11 +794,11 @@ async function fetchTemplate(code) {
 // 같은 코드로 하던 티어표가 있으면 이어서 할지 묻기
 function startFromTemplate(tpl, label) {
   const prev = label !== "긴 코드" && Object.values(lists).filter(l => l.fromCode === label).sort((a, b) => b.updated - a.updated)[0];
-  const fresh = () => { const l = listFromTemplate(tpl, label); switchTo(l); toast(`'${l.title}' 시작! 항목을 줄로 옮겨 보세요.`, 3000); };
+  const fresh = () => { const l = listFromTemplate(tpl, label); switchTo(l); toast(`'${l.title}' 목록을 열었어요. 항목을 줄로 옮겨 보세요.`, 3000); };
   if (!prev) return fresh();
   const placed = prev.tiers.reduce((s, t) => s + t.items.length, 0);
   $("#resumeText").textContent = `'${prev.title}' — ${fmtDate(prev.updated)}에 하던 것 (항목 ${placed}개 배치함)`;
-  $("#resumeGo").onclick = () => { closeModal("mResume"); switchTo(prev); toast("이어서 해요!"); };
+  $("#resumeGo").onclick = () => { closeModal("mResume"); switchTo(prev); toast("하던 것을 이어서 해요"); };
   $("#resumeNew").onclick = () => { closeModal("mResume"); fresh(); };
   openModal("mResume");
 }

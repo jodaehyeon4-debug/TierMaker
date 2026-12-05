@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>교사용 모둠 활동 · 우리반 티어메이커</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="style.css?v=20261201b">
+<link rel="stylesheet" href="style.css?v=20261205u">
 <style>
   body{display:block;height:auto;overflow:auto}
   .dash{padding:16px 18px 40px;max-width:1800px;margin:0 auto}
@@ -13,7 +13,7 @@
   .dash-head h1{margin:0;font-size:26px;letter-spacing:-.4px;flex:1;min-width:280px}
   .dash-head h1 small{display:block;font-size:14px;color:var(--muted);font-weight:600;margin-bottom:4px}
   .join-box{background:#24241d;border:1px solid #45453b;border-radius:14px;padding:10px 16px;display:flex;align-items:center;gap:14px}
-  .join-box .code{font-family:ui-monospace,Consolas,monospace;font-size:40px;font-weight:800;letter-spacing:8px;color:var(--accent)}
+  .join-box .code{font-family:ui-monospace,Consolas,monospace;font-size:40px;font-weight:700;letter-spacing:8px;color:var(--accent)}
   .join-box .how{font-size:13.5px;color:var(--muted);line-height:1.5}
   .groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:14px}
   .gcard{background:var(--panel);border:1px solid #33332b;border-radius:14px;padding:10px;cursor:zoom-in;transition:border-color .15s}
@@ -41,14 +41,14 @@
   .sbox h2{margin:0 0 4px;font-size:18px}
   .sbox p{margin:0 0 10px;font-size:13px;color:var(--muted)}
   .rank{display:grid;grid-template-columns:28px 44px 1fr 110px;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid #2c2c25;font-size:14.5px}
-  .rank .n{font-weight:800;color:var(--muted);text-align:right}
+  .rank .n{font-weight:700;color:var(--muted);text-align:right}
   .th{width:40px;height:40px;border-radius:4px;overflow:hidden;background:#555;position:relative}
   .th img{width:100%;height:100%;object-fit:cover}
-  .th .txt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;color:#171714;text-align:center;line-height:1.1;padding:2px}
+  .th .txt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#171714;text-align:center;line-height:1.1;padding:2px}
   .bar{height:10px;border-radius:5px;background:#2c2c25;overflow:hidden}
   .bar i{display:block;height:100%;background:var(--accent)}
   .dist{display:flex;gap:2px;flex-wrap:wrap}
-  .dist i{font-style:normal;font-size:11.5px;font-weight:800;color:#171714;border-radius:4px;padding:1px 5px}
+  .dist i{font-style:normal;font-size:11.5px;font-weight:700;color:#171714;border-radius:4px;padding:1px 5px}
   .gchat{margin:8px 4px 0;padding:6px 8px;background:#1a1a16;border-radius:8px;font-size:12.5px;line-height:1.5;color:#dcdcd2;max-height:96px;overflow:auto}
   .gcard.focus .gchat{max-height:none;font-size:15px}
   .gchat.empty{color:var(--dim)}
@@ -64,7 +64,7 @@
   .start-wrap .sub{color:var(--muted);margin:0 0 18px;line-height:1.6}
   .start-form{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
   .start-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted);font-weight:700}
-  .start-form input,.start-form select{height:48px;background:#141411;border:1px solid #4a4a40;color:var(--text);border-radius:10px;padding:0 12px;font-size:20px;font-weight:800}
+  .start-form input,.start-form select{height:48px;background:#141411;border:1px solid #4a4a40;color:var(--text);border-radius:10px;padding:0 12px;font-size:20px;font-weight:700}
   .start-form input{width:260px;text-transform:uppercase;letter-spacing:2px}
   .start-form .btn{height:48px}
   .err{color:#ff8a8a;font-weight:700;min-height:1em}
@@ -80,13 +80,13 @@
   .avg-table{width:100%;border-collapse:collapse;font-size:14.5px}
   .avg-table th{font-size:12px;color:var(--muted);text-align:left;font-weight:700;padding:6px 6px;border-bottom:1px solid #3a3a32;position:sticky;top:0;background:var(--panel)}
   .avg-table td{padding:4px 6px;border-bottom:1px solid #2c2c25;vertical-align:middle}
-  .avg-table td.n{font-weight:800;color:var(--muted);text-align:right;width:36px}
+  .avg-table td.n{font-weight:700;color:var(--muted);text-align:right;width:36px}
   .avg-table td.nm{font-weight:700}
-  .avg-table td.avg{font-weight:800;font-size:16px;color:var(--accent);width:56px}
+  .avg-table td.avg{font-weight:700;font-size:16px;color:var(--accent);width:56px}
   .avg-table td.cnt{color:var(--muted);white-space:nowrap}
   .avg-table tr.none{opacity:.45}
   .avg-table .th{width:36px;height:36px}
-  .tchip{display:inline-block;min-width:28px;text-align:center;font-weight:800;color:#171714;border-radius:6px;padding:1px 8px}
+  .tchip{display:inline-block;min-width:28px;text-align:center;font-weight:700;color:#171714;border-radius:6px;padding:1px 8px}
   .dim{color:var(--dim);font-size:12.5px}
   .dmsg{padding:60px 20px;text-align:center;color:var(--muted);font-size:16px}
   .tools{display:flex;gap:8px}
