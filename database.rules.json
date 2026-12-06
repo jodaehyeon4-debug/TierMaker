@@ -15,6 +15,35 @@
         },
         "$other": { ".validate": false }
       }
+    },
+    "wc": {
+      "$code": {
+        ".read": "auth != null",
+        ".write": "auth != null && data.child('meta/owner').val() === auth.uid",
+        "meta": {
+          ".write": "auth != null && (!data.exists() || data.child('owner').val() === auth.uid)",
+          ".validate": "newData.child('owner').val() === auth.uid && newData.child('title').isString() && newData.child('title').val().length <= 80"
+        },
+        "cands": { ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid" },
+        "bracket": { ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid" },
+        "cur": { ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid" },
+        "hide": { ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid" },
+        "members": {
+          "$uid": {
+            ".write": "auth != null && auth.uid === $uid && root.child('wc').child($code).child('meta').exists()",
+            ".validate": "!newData.exists() || (newData.child('name').isString() && newData.child('name').val().length >= 1 && newData.child('name').val().length <= 20)"
+          }
+        },
+        "votes": {
+          "$key": {
+            "$uid": {
+              ".write": "auth != null && auth.uid === $uid && root.child('wc').child($code).child('cur/state').val() === 'open' && $key === root.child('wc').child($code).child('cur/key').val()",
+              ".validate": "newData.hasChildren(['pick', 'why', 'name']) && (newData.child('pick').val() === 'a' || newData.child('pick').val() === 'b') && newData.child('why').isString() && newData.child('why').val().length >= 5 && newData.child('why').val().length <= 200 && newData.child('name').isString() && newData.child('name').val().length <= 20"
+            }
+          }
+        },
+        "$other": { ".validate": false }
+      }
     }
   }
 }
