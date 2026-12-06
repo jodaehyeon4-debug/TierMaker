@@ -106,7 +106,7 @@ function startPage() {
       const c = await R.create({ title: t, cands: used, bracket });
       remember({ code: c, title: t });
       location.href = `?code=${c}${FAKE}`;
-    } catch (e2) { err.textContent = e2.message || "방을 열지 못했어요."; go.disabled = false; go.textContent = "방 열기"; }
+    } catch (e2) { err.textContent = /permission/i.test(String(e2 && (e2.code || e2.message))) ? "서버 규칙이 아직 바뀌지 않았어요. 교사용 안내의 'Firebase 보안 규칙 바꾸기'를 해 주세요." : (e2.message || "방을 열지 못했어요."); go.disabled = false; go.textContent = "방 열기"; }
   });
   refresh();
 }
