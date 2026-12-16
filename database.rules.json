@@ -13,7 +13,9 @@
             ".write": "auth != null && root.child('sessions').child($code).child('meta').exists()"
           }
         },
-        "$other": { ".validate": false }
+        "$other": {
+          ".validate": false
+        }
       }
     },
     "wc": {
@@ -24,10 +26,18 @@
           ".write": "auth != null && (!data.exists() || data.child('owner').val() === auth.uid)",
           ".validate": "newData.child('owner').val() === auth.uid && newData.child('title').isString() && newData.child('title').val().length <= 80"
         },
-        "cands": { ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid" },
-        "bracket": { ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid" },
-        "cur": { ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid" },
-        "hide": { ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid" },
+        "cands": {
+          ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid"
+        },
+        "bracket": {
+          ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid"
+        },
+        "cur": {
+          ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid"
+        },
+        "hide": {
+          ".write": "auth != null && root.child('wc').child($code).child('meta/owner').val() === auth.uid"
+        },
         "members": {
           "$uid": {
             ".write": "auth != null && auth.uid === $uid && root.child('wc').child($code).child('meta').exists()",
@@ -42,7 +52,88 @@
             }
           }
         },
-        "$other": { ".validate": false }
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "city": {
+      "$code": {
+        ".read": "auth != null",
+        "meta": {
+          ".write": "auth != null && (!data.exists() || data.child('owner').val() === auth.uid)",
+          ".validate": "newData.child('owner').val() === auth.uid && newData.child('name').isString() && newData.child('name').val().length <= 12"
+        },
+        "tiles": {
+          ".write": "auth != null && root.child('city').child($code).child('meta/owner').val() === auth.uid"
+        },
+        "ter": {
+          ".write": "auth != null && root.child('city').child($code).child('meta/owner').val() === auth.uid"
+        },
+        "res": {
+          ".write": "auth != null && root.child('city').child($code).child('meta/owner').val() === auth.uid"
+        },
+        "sim": {
+          ".write": "auth != null && root.child('city').child($code).child('meta/owner').val() === auth.uid"
+        },
+        "hist": {
+          ".write": "auth != null && root.child('city').child($code).child('meta/owner').val() === auth.uid"
+        },
+        "deny": {
+          ".write": "auth != null && root.child('city').child($code).child('meta/owner').val() === auth.uid"
+        },
+        "acts": {
+          ".write": "auth != null && root.child('city').child($code).child('meta/owner').val() === auth.uid",
+          "$id": {
+            ".write": "auth != null && !data.exists() && root.child('city').child($code).child('meta').exists()",
+            ".validate": "newData.hasChildren(['u','k','x','y']) && newData.child('u').val() === auth.uid && newData.child('k').isString() && newData.child('k').val().matches(/^[a-z0-9]{2,9}$/) && newData.child('x').isNumber() && newData.child('x').val() >= 0 && newData.child('x').val() < 66 && newData.child('y').isNumber() && newData.child('y').val() >= 0 && newData.child('y').val() < 66 && (!newData.child('n').exists() || (newData.child('n').isString() && newData.child('n').val().length <= 12))",
+            "u": {
+              ".validate": "true"
+            },
+            "k": {
+              ".validate": "true"
+            },
+            "x": {
+              ".validate": "true"
+            },
+            "y": {
+              ".validate": "true"
+            },
+            "n": {
+              ".validate": "true"
+            },
+            "$other": {
+              ".validate": "false"
+            }
+          }
+        },
+        "cur": {
+          "$uid": {
+            ".write": "auth != null && auth.uid === $uid && root.child('city').child($code).child('meta').exists()",
+            ".validate": "!newData.exists() || (newData.child('n').isString() && newData.child('n').val().length <= 12 && newData.child('x').isNumber() && newData.child('y').isNumber() && (!newData.child('k').exists() || (newData.child('k').isString() && newData.child('k').val().length <= 9)))",
+            "n": {
+              ".validate": "true"
+            },
+            "x": {
+              ".validate": "true"
+            },
+            "y": {
+              ".validate": "true"
+            },
+            "k": {
+              ".validate": "true"
+            },
+            "h": {
+              ".validate": "true"
+            },
+            "$other": {
+              ".validate": "false"
+            }
+          }
+        },
+        "$other": {
+          ".validate": false
+        }
       }
     }
   }
