@@ -333,3 +333,13 @@ a.btn.primary{color:var(--accent-ink)}
 .trash-tile{--tile:48px}
 .trash-tile .item{cursor:default}
 @media (max-width:960px){#chatPanel{right:10px;left:10px;width:auto;bottom:auto;top:110px;height:min(320px,45dvh)}}
+
+/* ---------- 휴대폰: 추가·이모지·사진 단추가 화면 밖으로 잘리지 않게 두 줄로 ---------- */
+@media (max-width:600px){
+  .workspace{grid-template-rows:minmax(0,1fr) minmax(250px,42%)}
+  .adder{flex-direction:column}
+  .adder-input{flex:none}
+  .adder-input .btn{width:auto;padding:0 14px;font-size:15px;gap:6px;flex:none}
+  .adder-more{display:grid}
+  .adder-more .btn{width:auto;padding:0 10px;font-size:15px;gap:8px}
+}
